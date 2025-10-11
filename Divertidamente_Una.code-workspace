@@ -1,45 +1,47 @@
-import java.ultil.scanner;
+import java.util.Scanner;
 
 public class DivertidamenteIniciante {
     public static void main (String [] args){
-        Scanner sc = new Scanner (Systemm.in);
-        
+        Scanner sc = new Scanner (System.in);
         
         int alegria = 0;
         int tristeza = 0;
         
-        System.out.println("Quantas amizades rayley fez?");
-        int amizades = sc.nextint();
+        System.out.println("Quantas amizades Rayley fez?");
+       
+        int amizades = sc.nextInt(); 
         
         if (amizades == 0)
-
-        { tristeza = tristeza + 30;} 
-        
+        { 
+            tristeza = tristeza + 30;
+        } 
         else
-        
-        {alegria = alegria + 30;}
+        {
+            alegria = alegria + 30;
+        }
         
         System.out.println("Digite a nota da A1");
-        double n1 = sc.nextdouble();
+        double n1 = sc.nextDouble();
         
         System.out.println("Digite a nota da A2");
-        double n2 = sc.nextdouble();
+        double n2 = sc.nextDouble();
         
         System.out.println("Digite a nota da A3");
-        double n3 = sc.nextdouble();
+        double n3 = sc.nextDouble();
         
-        double media = (n1 + n2 + n3)/  3;
+        double media = (n1 + n2 + n3) / 3;
         
-        if (media >=7)
-        
-        {alegria = alegria + 50;}
-        
+        if (media >= 7)
+        {
+            alegria = alegria + 50;
+        }
         else
+        {
+            tristeza = tristeza + 50;
+        }
         
-        {tristeza = tristeza + 50;}
-        
-        SYstem.out.println("Quantos exercicios voce fez? (maximo 10)");
-        int feitos = sc.nextint();
+        System.out.println("Quantos exercicios voce fez? (maximo 10)"); 
+        int feitos = sc.nextInt();
         
         int naofeito = 10 - feitos;
         
@@ -47,21 +49,18 @@ public class DivertidamenteIniciante {
         tristeza = tristeza + (naofeito * 10);
         
         if (alegria > tristeza)
-        
-        {System.out.println ("A mudanca foi Incrivel para Rayley");}
-        
+        {
+            System.out.println ("A mudanca foi Incrivel para Rayley");
+        }
         else 
+        {
+            System.out.println("A mudanca foi Desagradavel para Rayley");
+        }
         
-        {System.out.println("A mudanca foi Desagradavel para Rayley");}
+        System.out.println("Pontos de Alegria: " + alegria);
+      
+        System.out.println("Pontos de Tristeza: " + tristeza); 
         
-        System.out.println("Pontos de Alegria:" + alegria);
-        System.out.println("Pontos de tristeza" + tristeza);
-        
-        
-        
-        
-        
-        
-        
+        sc.close();
     }
 }
