@@ -1,3 +1,67 @@
-{
-	"folders": []
+import java.ultil.scanner;
+
+public class DivertidamenteIniciante {
+    public static void main (String [] args){
+        Scanner sc = new Scanner (Systemm.in);
+        
+        
+        int alegria = 0;
+        int tristeza = 0;
+        
+        System.out.println("Quantas amizades rayley fez?");
+        int amizades = sc.nextint();
+        
+        if (amizades == 0)
+
+        { tristeza = tristeza + 30;} 
+        
+        else
+        
+        {alegria = alegria + 30;}
+        
+        System.out.println("Digite a nota da A1");
+        double n1 = sc.nextdouble();
+        
+        System.out.println("Digite a nota da A2");
+        double n2 = sc.nextdouble();
+        
+        System.out.println("Digite a nota da A3");
+        double n3 = sc.nextdouble();
+        
+        double media = (n1 + n2 + n3)/  3;
+        
+        if (media >=7)
+        
+        {alegria = alegria + 50;}
+        
+        else
+        
+        {tristeza = tristeza + 50;}
+        
+        SYstem.out.println("Quantos exercicios voce fez? (maximo 10)");
+        int feitos = sc.nextint();
+        
+        int naofeito = 10 - feitos;
+        
+        alegria = alegria + (feitos * 10);
+        tristeza = tristeza + (naofeito * 10);
+        
+        if (alegria > tristeza)
+        
+        {System.out.println ("A mudanca foi Incrivel para Rayley");}
+        
+        else 
+        
+        {System.out.println("A mudanca foi Desagradavel para Rayley");}
+        
+        System.out.println("Pontos de Alegria:" + alegria);
+        System.out.println("Pontos de tristeza" + tristeza);
+        
+        
+        
+        
+        
+        
+        
+    }
 }
